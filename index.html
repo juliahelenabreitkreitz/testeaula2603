@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Aula Desenvolvimento Web I | 12/03/2026</title>
+</head>
+<body>
+    <h1>Aula Desenvolvimento Web I | 12/03/2026</h1>
+    <form action="https://servidor.com/falso.php" method="get">
+        <p>Digite seu nome abaixo.</p>
+        <input type="text" id="texto" name="texto"><br><br>
+        <p>Digite sua senha abaixo.</p>
+        <input type="password" id="senha" nome="senha"><br><br>
+        <p>Escolha o dia da semana em que prefere comparecer às aulas.</p>
+        <input type="radio" id="segunda" name="dia" value="segunda"><label for="segunda">Segunda-feira</label><br>
+        <input type="radio" id="quarta" name="dia" value="quarta"><label for="quarta">Quarta-feira</label><br>
+        <input type="radio" id="sexta" name="dia" value="sexta"><label for="sexta">Sexta-feira</label><br><br>
+        <p>Escolha o horário em que pretende comparecer às aulas.</p>
+        <input type="time" id="horario" name="horario"><br><br>
+        <p>Selecione abaixo sua(a) cor(es) favorita(s). Você pode selecionar mais de uma!</p>
+        <input type="checkbox" id="roxo" name="pref" value="roxo"><label for="roxo">Roxo</label><br>
+        <input type="checkbox" id="rosa" name="pref" value="rosa"><label for="rosa">Rosa</label><br>
+        <input type="checkbox" id="azul" name="pref" value="azul"><label for="azul">Azul</label><br>
+        <input type="checkbox" id="amarelo" name="pref" value="amarelo"><label for="amarelo">Amarelo</label><br>
+        <input type="checkbox" id="verde" name="pref" value="verde"><label for="verde">Verde</label><br><br>
+        <p>Em qual Estado você mora?</p>
+        <select id="estado" name="estado" multiple size="1">
+            <option value="RS">RS</option>
+            <option value="SC">SC</option>
+            <option value="PR">PR</option>
+            <option value="MS">MS</option>
+            <option value="MT">MT</option>
+        </select><br><br>
+        <p>Digite aqui suas pretensões:</p>
+        <textarea id="grande" name="grande" rows="10"></textarea><br><br>
+        <input type="reset" id="limpar" name="limpar">
+        <input type="submit" id="enviar" name="enviar">
+    </form>
+</body>
+</html>
